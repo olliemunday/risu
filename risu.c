@@ -514,7 +514,7 @@ static void unload_image()
 #ifdef RISU_MACOS9
     free((void*)image_start_address);
 #endif
-    image_start_address = NULL;
+    image_start_address = 0;
     image_start = NULL;
 }
 
